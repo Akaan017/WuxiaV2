@@ -1,0 +1,16 @@
+{
+  "name": "wuxia-discord-bot",
+  "version": "2.0.0",
+  "description": "Wuxia/Xianxia Discord bot — full cultivation RPG with turn-based combat, dungeons, skill trees, sects, auctions, crafting, world events and more.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.0.0",
+    "dotenv": "^16.0.0"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
